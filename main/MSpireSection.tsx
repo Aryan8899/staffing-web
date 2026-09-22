@@ -201,7 +201,7 @@ export default function MSpireSection() {
             <div className="md:w-1/2">
               <p className="text-gray-600 text-[15px] leading-relaxed">
                 At{" "}
-                <strong className="text-gray-900">TalentNexa Consulting</strong>, we provide our clients and candidates with side-by-side career mapping, trusted guidance, and streamlined professional opportunities. We understand the importance of making confident workforce decisions and career moves, and we are here to support you at every single step.
+                <strong className="text-gray-900">Ascemdora Talent Solutions</strong>, we provide our clients and candidates with side-by-side career mapping, trusted guidance, and streamlined professional opportunities. We understand the importance of making confident workforce decisions and career moves, and we are here to support you at every single step.
               </p>
             </div>
           </div>

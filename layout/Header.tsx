@@ -137,8 +137,8 @@ export default function Header() {
           <a href="/" className="shrink-0 flex items-center py-1">
             <img
               src="/header.png"
-              alt="TalentNexa Consulting"
-              className="h-16 md:h-20 w-auto object-contain"
+              alt="Ascemdora Talent Solutions"
+              className="h-16 md:h-25 w-auto object-contain"
             />
           </a>
 

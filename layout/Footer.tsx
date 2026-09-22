@@ -93,7 +93,7 @@ export default function Footer() {
         {/* Brand / About */}
         <div className="lg:pr-6">
           <div className="w-10 h-0.75 bg-[#3B6FE8] mb-5" />
-          <h3 className="text-lg font-bold text-white mb-4">TalentNexa Consulting</h3>
+          <h3 className="text-lg font-bold text-white mb-4">Ascemdora Talent Solutions</h3>
           <p className="text-gray-400 text-[14px] leading-relaxed mb-6">
             Connecting the right people with the right opportunities.
           </p>
@@ -196,7 +196,7 @@ export default function Footer() {
       {/* Bottom bar */}
       <div className="border-t border-gray-800">
         <div className="max-w-7xl mx-auto px-6 py-5 text-center text-gray-400 text-[13px]">
-          Copyright © 2023 TalentNexa Consulting
+          Copyright © 2023 Ascemdora Talent Solutions
         </div>
       </div>
     </footer>

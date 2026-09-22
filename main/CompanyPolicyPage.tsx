@@ -22,7 +22,7 @@ export default function CompanyPolicyPage() {
           <div className="w-10 h-0.75 bg-orange-500 mb-4" />
           <h1 className="text-3xl sm:text-4xl font-extrabold">Company Policy</h1>
           <p className="text-gray-400 text-[14px] mt-3">
-            TalentNexa Consulting — Terms, Transparency &amp; Conduct
+            Ascemdora Talent Solutions — Terms, Transparency &amp; Conduct
           </p>
         </div>
       </section>
@@ -31,7 +31,7 @@ export default function CompanyPolicyPage() {
       <section className="px-6 py-14">
         <div className="max-w-4xl mx-auto">
           <p className="text-gray-600 text-[15px] leading-relaxed">
-            At <strong className="text-gray-900">TalentNexa Consulting</strong>, we believe
+            At <strong className="text-gray-900">Ascemdora Talent Solutions</strong>, we believe
             that every professional engagement should begin with clear terms and mutual
             understanding.
           </p>
@@ -39,7 +39,7 @@ export default function CompanyPolicyPage() {
           <SectionHeading>Client Agreement Is Mandatory</SectionHeading>
           <ul className="space-y-3 text-gray-600 text-[15px] leading-relaxed list-disc pl-5">
             <li>
-              TalentNexa Consulting works with companies only after a formal recruitment
+              Ascemdora Talent Solutions works with companies only after a formal recruitment
               agreement has been discussed, accepted and signed by both parties.
             </li>
             <li>
@@ -49,7 +49,7 @@ export default function CompanyPolicyPage() {
             </li>
             <li>We do not undertake recruitment assignments without a valid agreement in place.</li>
             <li>
-              This policy protects both the client and TalentNexa Consulting and ensures that
+              This policy protects both the client and Ascemdora Talent Solutions and ensures that
               there is no misunderstanding during the recruitment process.
             </li>
           </ul>
@@ -57,7 +57,7 @@ export default function CompanyPolicyPage() {
           <SectionHeading>No Candidate Charges</SectionHeading>
           <ul className="space-y-3 text-gray-600 text-[15px] leading-relaxed list-disc pl-5">
             <li>
-              TalentNexa Consulting does not charge candidates any recruitment, registration,
+              Ascemdora Talent Solutions does not charge candidates any recruitment, registration,
               placement or interview fee.
             </li>
             <li>

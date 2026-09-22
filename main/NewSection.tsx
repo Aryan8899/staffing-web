@@ -31,7 +31,7 @@ export default function NewSection() {
             <div className="w-14 h-0.75 bg-orange-400 rounded-full mb-5" />
             <h2 className="text-4xl font-extrabold text-slate-900 mb-6">Why Choose Us?</h2>
             <p className="text-slate-600 text-base leading-relaxed">
-              <span className="font-extrabold text-slate-900">TalentNexa Consulting </span>
+              <span className="font-extrabold text-slate-900">Ascemdora Talent Solutions </span>
             is a specialized recruitment and talent acquisition firm dedicated to bridging the gap between organizations and qualified professionals across all experience levels, from fresh graduates to seasoned executives. Rather than focusing on volume, the firm prioritizes precision, quality, and clear communication to foster long-term professional relationships For job seekers, the agency acts as a transparent career gateway, providing opportunities to connect with top-tier hiring companies across various industries.
             </p>
 

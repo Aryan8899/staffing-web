@@ -298,7 +298,7 @@ const AboutSection = () => {
 
             {/* Para 1 */}
             <p className="about-para">
-              We at <strong style={{ color: "#111827" }}>TalentNexa Consulting</strong> provides recruitment and talent acquisition support to companies looking for reliable and skilled professionals.
+              We at <strong style={{ color: "#111827" }}>Ascemdora Talent Solutions</strong> provides recruitment and talent acquisition support to companies looking for reliable and skilled professionals.
 
               Our approach is simple: understand what the company needs, identify suitable candidates,
 

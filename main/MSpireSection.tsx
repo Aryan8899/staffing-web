@@ -100,11 +100,10 @@ function FeedbackCard({ type, quote, attribution, avatarUrl }: FeedbackCardProps
           </div>
         )}
         <span
-          className={`inline-block text-[11px] font-semibold px-3 py-1 rounded-full ${
-            isPartner
+          className={`inline-block text-[11px] font-semibold px-3 py-1 rounded-full ${isPartner
               ? "bg-orange-50 text-orange-600"
               : "bg-blue-50 text-[#3B6FE8]"
-          }`}
+            }`}
         >
           {type}
         </span>
@@ -250,7 +249,7 @@ export default function MSpireSection() {
               </p>
             </div>
             <a
-              href="mailto:info@talentnexa.com?subject=Feedback%20for%20TalentNexa"
+              href="mailto:info@ascendoratalentsolutions.co.in?subject=Feedback%20for%20TalentNexa"
               className="bg-[#3B6FE8] hover:bg-blue-700 text-white font-semibold px-8 py-3 rounded-md transition-colors whitespace-nowrap inline-block text-center"
             >
               Share Your Feedback

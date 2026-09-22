@@ -48,7 +48,7 @@ export default function ContactSection() {
               <Phone size={16} className="text-[#3f5fa6]" /> +91 93132 68260
             </div> */}
             <div className="flex items-center gap-3 text-gray-600 text-sm">
-              <Mail size={16} className="text-[#3f5fa6]" /> recruitment@infotalentnexa.in
+              <Mail size={16} className="text-[#3f5fa6]" /> info@ascendoratalentsolutions.co.in
             </div>
             <div className="flex items-center gap-3 text-gray-600 text-sm">
               <MapPin size={16} className="text-[#3f5fa6]" /> Sonar Dangal, G.T. Road,

@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { Phone, Mail, MapPin, ChevronDown, Menu, X, LucideProps, ArrowRight } from "lucide-react";
+import { Mail, MapPin, Menu, X, LucideProps, ArrowRight } from "lucide-react";
 
 const FacebookIcon = ({ size = 14 }: { size?: number }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor">
@@ -30,15 +30,7 @@ const LinkedinIcon = ({ size = 14 }: { size?: number }) => (
 
 type IconComponent = React.FC<{ size?: number }> | React.FC<LucideProps>;
 
-const aboutItems = [
-  { label: "Our Story", id: "about" },];
-const serviceItems = [
-  { label: "Recruitment", id: "services" },
-  { label: "HR Consulting", id: "services" },
-  { label: "Staffing", id: "services" },
-];
-
-const JOB_SEEKER_EMAIL = "info@talentnexa.com";
+const JOB_SEEKER_EMAIL = "info@ascendoratalentsolutions.co.in";
 const JOB_SEEKER_MAILTO = `mailto:${JOB_SEEKER_EMAIL}?subject=${encodeURIComponent(
   "Job Seeker Inquiry"
 )}`;
@@ -57,10 +49,6 @@ const navLinks = [
 export default function Header() {
   const router = useRouter();
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [aboutOpen, setAboutOpen] = useState(false);
-  const [servicesOpen, setServicesOpen] = useState(false);
-  const [mobileAboutOpen, setMobileAboutOpen] = useState(false);
-  const [mobileServicesOpen, setMobileServicesOpen] = useState(false);
 
   // Handles both real page navigation (Jobs) and same-page scroll links.
   const handleNavClick = (
@@ -71,8 +59,6 @@ export default function Header() {
   ) => {
     e.preventDefault();
     setMobileOpen(false);
-    setMobileAboutOpen(false);
-    setMobileServicesOpen(false);
 
     if (isPage) {
       router.push(href);
@@ -88,41 +74,54 @@ export default function Header() {
     }
   };
 
-  const socials: { icon: IconComponent; href: string }[] = [
-    { icon: FacebookIcon, href: "#" },
-    { icon: TwitterIcon, href: "#" },
-    { icon: InstagramIcon, href: "#" },
-    { icon: LinkedinIcon, href: "#" },
-    { icon: MapPin, href: "#" },
+  const socials: { icon: IconComponent; href: string; label: string }[] = [
+    { icon: FacebookIcon, href: "#", label: "Facebook" },
+    {
+      icon: TwitterIcon,
+      href: "https://x.com/ascendoras?s=11",
+      label: "Twitter",
+    },
+    {
+      icon: InstagramIcon,
+      href: "https://www.instagram.com/ascendora_talent_solutions?stkn=eTdzeTBrNWp1Y2cx&utm_source=qr",
+      label: "Instagram",
+    },
+    { icon: LinkedinIcon, href: "#", label: "LinkedIn" },
+    { icon: MapPin, href: "#", label: "Location" },
   ];
 
   return (
-    <header className="w-full font-sans sticky top-0 z-50 bg-white shadow-sm">
+    <header className="w-full font-sans sticky top-0 z-50">
       {/* Top info bar */}
-      <div className="bg-[#4d7ab8] text-white">
-        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-4 py-2 text-xs md:text-sm md:px-8">
-          <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
-            {/* <a href="tel:+919313268260" className="flex items-center gap-1.5 hover:text-white/80 transition-colors">
-              <Phone size={13} className="shrink-0" />
-              <span className="hidden xs:inline">Call : </span>
-              <span>+91 93132 68260</span>
-            </a> */}
-            <a href="mailto:recruitment@infotalentnexa.in" className="hidden sm:flex items-center gap-1.5 hover:text-white/80 transition-colors">
-              <Mail size={13} className="shrink-0" />
+      <div className="bg-[#16305c] text-white/90">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-4 py-2 text-xs md:px-8">
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-1">
+            {/* <a
+              href="mailto:recruitment@infotalentnexa.in"
+              className="hidden sm:flex items-center gap-1.5 text-white/80 transition-colors hover:text-white"
+            >
+              <Mail size={13} className="shrink-0 text-[#7fa6e3]" />
               <span>recruitment@infotalentnexa.in</span>
-            </a>
-            <a href="mailto:careers@mspireventures.com" className="hidden md:flex items-center gap-1.5 hover:text-white/80 transition-colors">
-              <Mail size={13} className="shrink-0" />
-              <span>careers@mspireventures.com</span>
+            </a> */}
+            {/* <span className="hidden md:block h-3 w-px bg-white/20" /> */}
+            <a
+              href="mailto:info@ascendoratalentsolutions.co.in"
+              className="hidden md:flex items-center gap-1.5 text-white/80 transition-colors hover:text-white"
+            >
+              <Mail size={13} className="shrink-0 text-[#7fa6e3]" />
+              <span>info@ascendoratalentsolutions.co.in</span>
             </a>
           </div>
 
-          <div className="flex items-center gap-1.5">
-            {socials.map(({ icon: Icon, href }, i) => (
+          <div className="flex items-center gap-2">
+            {socials.map(({ icon: Icon, href, label }, i) => (
               <a
                 key={i}
                 href={href}
-                className="flex h-6 w-6 md:h-7 md:w-7 items-center justify-center rounded-full bg-white/15 transition-colors hover:bg-white/30"
+                target={href.startsWith("http") ? "_blank" : undefined}
+                rel={href.startsWith("http") ? "noopener noreferrer" : undefined}
+                aria-label={label}
+                className="flex h-6 w-6 items-center justify-center rounded-full text-white/70 transition-all hover:bg-white/10 hover:text-white"
               >
                 <Icon size={13} />
               </a>
@@ -132,57 +131,39 @@ export default function Header() {
       </div>
 
       {/* Main nav bar */}
-      <div className="border-b border-gray-200 bg-white">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-2.5 md:px-8">
-          <a href="/" className="shrink-0 flex items-center py-1">
+      <div className="bg-white shadow-[0_1px_0_rgba(15,30,60,0.08)]">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-4 py-3 md:px-8">
+          <a href="/" className="flex shrink-0 items-center gap-3">
             <img
               src="/header.png"
-              alt="Ascemdora Talent Solutions"
-              className="h-16 md:h-25 w-auto object-contain"
+              alt="Ascendora Talent Solutions"
+              className="h-16 w-auto object-contain md:h-20"
             />
           </a>
 
-          <nav className="hidden items-center gap-7 xl:gap-9 lg:flex">
+          <nav className="hidden items-center gap-8 lg:flex">
             {navLinks.map((link) => (
-              <div
+              <a
                 key={link.label}
-                className="relative py-1"
-                onMouseEnter={() =>
-                  link.label === "About"
-                    ? setAboutOpen(true)
-                    : link.label === "Services"
-                      ? setServicesOpen(true)
-                      : null
-                }
-                onMouseLeave={() =>
-                  link.label === "About"
-                    ? setAboutOpen(false)
-                    : link.label === "Services"
-                      ? setServicesOpen(false)
-                      : null
-                }
+                href={link.href}
+                onClick={(e) => handleNavClick(e, link.id, link.href, link.isPage)}
+                className="relative py-1 text-[14.5px] font-medium text-[#334155] transition-colors hover:text-[#16305c] after:absolute after:-bottom-0.5 after:left-1/2 after:h-[2px] after:w-0 after:-translate-x-1/2 after:bg-[#3f5fa6] after:transition-all after:duration-200 hover:after:w-full"
               >
-                <a
-                  href={link.href}
-                  onClick={(e) => handleNavClick(e, link.id, link.href, link.isPage)}
-                  className="relative flex items-center gap-1 text-[14px] xl:text-[15px] font-medium text-gray-700 transition-colors hover:text-[#1f3f7a] after:absolute after:-bottom-1 after:left-0 after:h-[2px] after:w-0 after:bg-[#3f5fa6] after:transition-all after:duration-200 hover:after:w-full"
-                >
-                  {link.label}
-                </a>
-              </div>
+                {link.label}
+              </a>
             ))}
           </nav>
 
           <div className="flex items-center gap-3">
             <a
               href={JOB_SEEKER_MAILTO}
-              className="hidden items-center gap-1.5 rounded-lg bg-[#3f5fa6] px-5 xl:px-6 py-2.5 text-sm font-semibold text-white shadow-sm shadow-[#3f5fa6]/30 transition-all hover:bg-[#34508f] hover:shadow-md sm:inline-flex"
+              className="hidden items-center gap-2 rounded-full bg-[#16305c] px-5 py-2.5 text-sm font-semibold text-white transition-all hover:bg-[#1f3f7a] hover:shadow-lg hover:shadow-[#16305c]/20 sm:inline-flex"
             >
               Job Seeker
               <ArrowRight size={15} />
             </a>
             <button
-              className="text-gray-700 lg:hidden p-1.5 rounded-md hover:bg-gray-100 transition-colors"
+              className="rounded-md p-1.5 text-[#16305c] transition-colors hover:bg-gray-100 lg:hidden"
               onClick={() => setMobileOpen((o) => !o)}
               aria-label="Toggle menu"
             >
@@ -193,21 +174,20 @@ export default function Header() {
 
         {/* Mobile nav */}
         {mobileOpen && (
-          <nav className="flex flex-col border-t border-gray-100 bg-white px-4 py-3 lg:hidden">
+          <nav className="flex flex-col gap-0.5 border-t border-gray-100 bg-white px-4 py-3 lg:hidden">
             {navLinks.map((link) => (
-              <div key={link.label}>
-                <a
-                  href={link.href}
-                  onClick={(e) => handleNavClick(e, link.id, link.href, link.isPage)}
-                  className="flex w-full items-center rounded-md px-2 py-2.5 text-[15px] font-medium text-gray-800 hover:bg-gray-50 text-left"
-                >
-                  {link.label}
-                </a>
-              </div>
+              <a
+                key={link.label}
+                href={link.href}
+                onClick={(e) => handleNavClick(e, link.id, link.href, link.isPage)}
+                className="w-full rounded-md px-2 py-2.5 text-left text-[15px] font-medium text-[#334155] transition-colors hover:bg-[#16305c]/5 hover:text-[#16305c]"
+              >
+                {link.label}
+              </a>
             ))}
             <a
               href={JOB_SEEKER_MAILTO}
-              className="mt-2 flex items-center justify-center gap-1.5 rounded-lg bg-[#3f5fa6] px-4 py-2.5 text-center text-sm font-semibold text-white hover:bg-[#34508f] transition-colors"
+              className="mt-2 flex items-center justify-center gap-2 rounded-full bg-[#16305c] px-4 py-2.5 text-center text-sm font-semibold text-white transition-colors hover:bg-[#1f3f7a]"
             >
               Job Seeker
               <ArrowRight size={15} />

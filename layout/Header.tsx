@@ -95,7 +95,7 @@ export default function Header() {
       {/* Top info bar */}
       <div className="bg-[#16305c] text-white/90">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-4 py-2 text-xs md:px-8">
-          <div className="flex flex-wrap items-center gap-x-5 gap-y-1">
+          <div className="flex min-w-0 flex-1 items-center gap-x-5 gap-y-1">
             {/* <a
               href="mailto:recruitment@infotalentnexa.in"
               className="hidden sm:flex items-center gap-1.5 text-white/80 transition-colors hover:text-white"
@@ -106,14 +106,14 @@ export default function Header() {
             {/* <span className="hidden md:block h-3 w-px bg-white/20" /> */}
             <a
               href="mailto:info@ascendoratalentsolutions.co.in"
-              className="hidden md:flex items-center gap-1.5 text-white/80 transition-colors hover:text-white"
+              className="flex min-w-0 items-center gap-1.5 text-white/80 transition-colors hover:text-white"
             >
               <Mail size={13} className="shrink-0 text-[#7fa6e3]" />
-              <span>info@ascendoratalentsolutions.co.in</span>
+              <span className="truncate">info@ascendoratalentsolutions.co.in</span>
             </a>
           </div>
 
-          <div className="flex items-center gap-2">
+          <div className="flex shrink-0 items-center gap-2">
             {socials.map(({ icon: Icon, href, label }, i) => (
               <a
                 key={i}

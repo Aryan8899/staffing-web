@@ -101,8 +101,8 @@ function FeedbackCard({ type, quote, attribution, avatarUrl }: FeedbackCardProps
         )}
         <span
           className={`inline-block text-[11px] font-semibold px-3 py-1 rounded-full ${isPartner
-              ? "bg-orange-50 text-orange-600"
-              : "bg-blue-50 text-[#3B6FE8]"
+            ? "bg-orange-50 text-orange-600"
+            : "bg-blue-50 text-[#3B6FE8]"
             }`}
         >
           {type}
@@ -167,7 +167,7 @@ export default function MSpireSection() {
     {
       type: "Candidate Feedback",
       quote:
-        "TalentNexa was helpful throughout the process. The communication was clear, and I received proper information about the opportunity before moving forward.",
+        "Ascendora Talent Solutions was helpful throughout the process. The communication was clear, and I received proper information about the opportunity before moving forward.",
       attribution: "Priya Sharma",
       avatarUrl: "https://images.pexels.com/photos/18477692/pexels-photo-18477692.jpeg", // e.g. "/avatars/priya.jpg"
     },
@@ -200,7 +200,7 @@ export default function MSpireSection() {
             <div className="md:w-1/2">
               <p className="text-gray-600 text-[15px] leading-relaxed">
                 At{" "}
-                <strong className="text-gray-900">Ascemdora Talent Solutions</strong>, we provide our clients and candidates with side-by-side career mapping, trusted guidance, and streamlined professional opportunities. We understand the importance of making confident workforce decisions and career moves, and we are here to support you at every single step.
+                <strong className="text-gray-900">Ascendora Talent Solutions</strong>, we provide our clients and candidates with side-by-side career mapping, trusted guidance, and streamlined professional opportunities. We understand the importance of making confident workforce decisions and career moves, and we are here to support you at every single step.
               </p>
             </div>
           </div>
@@ -249,7 +249,7 @@ export default function MSpireSection() {
               </p>
             </div>
             <a
-              href="mailto:info@ascendoratalentsolutions.co.in?subject=Feedback%20for%20TalentNexa"
+              href="mailto:info@ascendoratalentsolutions.co.in?subject=Feedback%20for%20Ascendora Talent Solutions"
               className="bg-[#3B6FE8] hover:bg-blue-700 text-white font-semibold px-8 py-3 rounded-md transition-colors whitespace-nowrap inline-block text-center"
             >
               Share Your Feedback

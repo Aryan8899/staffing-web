@@ -23,7 +23,7 @@ const services: Service[] = [{
   image: "https://mspireventures.com/wp-content/uploads/2023/06/erherthrtht.png",
   fullDetails: {
     overview:
-      "Finding the right candidate takes time. At Ascemdora Talent Solutions, we help companies identify suitable candidates for their open positions. We first understand the role, required qualifications, experience and skills. Based on the requirement, we source and review candidate profiles, speak with suitable candidates, and share relevant CVs with the company.We also support the process by coordinating interviews and staying in touch with candidates and the hiring team until the recruitment process is completed. The final interview, selection and employment decision is made by the client company. Selected candidates are hired directly by the company.",
+      "Finding the right candidate takes time. At Ascendora Talent Solutions, we help companies identify suitable candidates for their open positions. We first understand the role, required qualifications, experience and skills. Based on the requirement, we source and review candidate profiles, speak with suitable candidates, and share relevant CVs with the company.We also support the process by coordinating interviews and staying in touch with candidates and the hiring team until the recruitment process is completed. The final interview, selection and employment decision is made by the client company. Selected candidates are hired directly by the company.",
 
 
 
@@ -38,7 +38,7 @@ const services: Service[] = [{
   image: "https://mspireventures.com/wp-content/uploads/2023/06/new-2.png",
   fullDetails: {
     overview:
-      "Practical recruitment support when your hiring team needs it. Hiring can become time-consuming when a company has multiple positions to fill or needs to find candidates with specific skills. Ascemdora Talent Solutions provides recruitment support to help businesses manage the candidate search more efficiently. We work with your hiring requirements, understand the type of person you are looking for, and help identify suitable candidates for the role. From finding profiles and reviewing CVs to shortlisting and coordinating with candidates, we can assist with the early stages of the hiring process. Our role is to make the recruitment process easier for your team while keeping the focus on finding candidates who are genuinely relevant to the position.",
+      "Practical recruitment support when your hiring team needs it. Hiring can become time-consuming when a company has multiple positions to fill or needs to find candidates with specific skills. Ascendora Talent Solutions provides recruitment support to help businesses manage the candidate search more efficiently. We work with your hiring requirements, understand the type of person you are looking for, and help identify suitable candidates for the role. From finding profiles and reviewing CVs to shortlisting and coordinating with candidates, we can assist with the early stages of the hiring process. Our role is to make the recruitment process easier for your team while keeping the focus on finding candidates who are genuinely relevant to the position.",
     features: [
       "Understanding the job requirement",
       "Searching for suitable candidates",
@@ -56,7 +56,7 @@ const services: Service[] = [{
   image: "https://mspireventures.com/wp-content/uploads/2023/06/new-3.png",
   fullDetails: {
     overview:
-      "Good hiring starts with reaching the right people. At Ascemdora Talent Solutions, we help businesses find candidates for their open positions through our professional network, referrals and targeted candidate outreach. We first understand what the company is looking for and then approach candidates who have a genuine connection with the role. Our aim is not to send hundreds of CVs. It is to introduce people who are worth considering.",
+      "Good hiring starts with reaching the right people. At Ascendora Talent Solutions, we help businesses find candidates for their open positions through our professional network, referrals and targeted candidate outreach. We first understand what the company is looking for and then approach candidates who have a genuine connection with the role. Our aim is not to send hundreds of CVs. It is to introduce people who are worth considering.",
     // features: [
     //   "Access to premium job platforms",
     //   "Referral network of 10,000+ professionals",
@@ -92,7 +92,7 @@ const services: Service[] = [{
   image: "https://mspireventures.com/wp-content/uploads/2023/06/new-5.png",
   fullDetails: {
     overview:
-      "Your next career move starts with the right opportunity. Whether you are starting your career or looking for a new role, Ascemdora Talent Solutions helps connect candidates with suitable openings shared by our hiring partners. For Freshers Starting your first job can be challenging. We share relevant entry-level opportunities where your education, skills and career interests match the employer’s requirements.For Working Professionals If you are considering a change, we can connect you with openings that are relevant to your experience, skills and preferred career direction.",
+      "Your next career move starts with the right opportunity. Whether you are starting your career or looking for a new role, Ascendora Talent Solutions helps connect candidates with suitable openings shared by our hiring partners. For Freshers Starting your first job can be challenging. We share relevant entry-level opportunities where your education, skills and career interests match the employer’s requirements.For Working Professionals If you are considering a change, we can connect you with openings that are relevant to your experience, skills and preferred career direction.",
     // features: [
     //   "100% free profile registration",
     //   "Visibility across multiple industries",

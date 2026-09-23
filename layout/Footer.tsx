@@ -93,7 +93,7 @@ export default function Footer() {
         {/* Brand / About */}
         <div className="lg:pr-6">
           <div className="w-10 h-0.75 bg-[#3B6FE8] mb-5" />
-          <h3 className="text-lg font-bold text-white mb-4">Ascemdora Talent Solutions</h3>
+          <h3 className="text-lg font-bold text-white mb-4">Ascendora Talent Solutions</h3>
           <p className="text-gray-400 text-[14px] leading-relaxed mb-6">
             Connecting the right people with the right opportunities.
           </p>
@@ -121,7 +121,7 @@ export default function Footer() {
                 <circle cx="4" cy="4" r="2" />
               </svg>
             </SocialIcon>
-            <SocialIcon href="https://www.google.com/maps/search/?api=1&query=Sonar+Dangal,+G.T.+Road,+Near+ICICI+Bank,+Chirkunda,+District+Dhanbad,+Jharkhand+828202">
+            <SocialIcon href="https://www.google.com/maps/place/Bank+More,+Dhanbad,+Jharkhand+826007/@23.7878335,86.4177972,17z/data=!3m1!4b1!4m6!3m5!1s0x39f6a334a476a3af:0xa9365fe4e3e8b31!8m2!3d23.7880937!4d86.418098!16s%2Fg%2F1hc13rq5t?entry=ttu&g_ep=EgoyMDI2MDkyMC4wIKXMDSoASAFQAw%3D%3D">
               <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
                 <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" />
               </svg>
@@ -153,7 +153,7 @@ export default function Footer() {
                 <rect x="3" y="10" width="7" height="2" rx="0.5" opacity="0.4" />
                 <path d="M20 4H4a1 1 0 00-1 1v14a1 1 0 001 1h16a1 1 0 001-1V5a1 1 0 00-1-1zm-9 3h6v1h-6V7zm0 2h6v1h-6V9zm-4-.5a1.5 1.5 0 110 3 1.5 1.5 0 010-3zM4.5 15c0-1.5 1.5-2.5 3-2.5s3 1 3 2.5H4.5zm8.5 0v-1h5v1h-5zm0-2v-1h5v1h-5z" />
               </svg>
-              <span>Sonar Dangal, G.T. Road,<br />Near ICICI Bank, Chirkunda,District: Dhanbad,<br />Jharkhand – 828202</span>
+              <span>Bank More, Katras Road,<br />Dhanbad, Jharkhand – 826001, India,</span>
             </li>
 
             {/* <li className="flex items-center gap-3 text-gray-300 text-[13.5px]">
@@ -196,7 +196,7 @@ export default function Footer() {
       {/* Bottom bar */}
       <div className="border-t border-gray-800">
         <div className="max-w-7xl mx-auto px-6 py-5 text-center text-gray-400 text-[13px]">
-          Copyright © 2023 Ascemdora Talent Solutions
+          Copyright © 2023 Ascendora Talent Solutions
         </div>
       </div>
     </footer>

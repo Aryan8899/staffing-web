@@ -75,7 +75,7 @@ export default function Header() {
   };
 
   const socials: { icon: IconComponent; href: string; label: string }[] = [
-    { icon: FacebookIcon, href: "#", label: "Facebook" },
+    { icon: FacebookIcon, href: "https://www.facebook.com/share/18WwNMMwJz/?mibextid=wwXIfr", label: "Facebook" },
     {
       icon: TwitterIcon,
       href: "https://x.com/ascendoras?s=11",
@@ -86,8 +86,8 @@ export default function Header() {
       href: "https://www.instagram.com/ascendora_talent_solutions?stkn=eTdzeTBrNWp1Y2cx&utm_source=qr",
       label: "Instagram",
     },
-    { icon: LinkedinIcon, href: "#", label: "LinkedIn" },
-    { icon: MapPin, href: "#", label: "Location" },
+    { icon: LinkedinIcon, href: "https://www.linkedin.com/company/ascendora-talent-solutions/", label: "LinkedIn" },
+    { icon: MapPin, href: "https://www.google.com/maps/place/Bank+More,+Dhanbad,+Jharkhand+826007/@23.7878335,86.4177972,17z/data=!3m1!4b1!4m6!3m5!1s0x39f6a334a476a3af:0xa9365fe4e3e8b31!8m2!3d23.7880937!4d86.418098!16s%2Fg%2F1hc13rq5t?entry=ttu&g_ep=EgoyMDI2MDkyMC4wIKXMDSoASAFQAw%3D%3D", label: "Location" },
   ];
 
   return (

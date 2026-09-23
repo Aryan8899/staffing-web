@@ -51,9 +51,9 @@ export default function ContactSection() {
               <Mail size={16} className="text-[#3f5fa6]" /> info@ascendoratalentsolutions.co.in
             </div>
             <div className="flex items-center gap-3 text-gray-600 text-sm">
-              <MapPin size={16} className="text-[#3f5fa6]" /> Sonar Dangal, G.T. Road,
-Near ICICI Bank, Chirkunda,District: Dhanbad,
-Jharkhand – 828202
+              <MapPin size={16} className="text-[#3f5fa6]" />
+              Bank More, Katras Road,
+              Dhanbad, Jharkhand – 826001, India,
             </div>
           </div>
         </div>

@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { Mail, MapPin, Menu, X, LucideProps, ArrowRight } from "lucide-react";
+import { Mail, MapPin, Menu, X, LucideProps, ArrowRight, Phone } from "lucide-react";
 
 const FacebookIcon = ({ size = 14 }: { size?: number }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor">
@@ -75,12 +75,12 @@ export default function Header() {
   };
 
   const socials: { icon: IconComponent; href: string; label: string }[] = [
-    { icon: FacebookIcon, href: "https://www.facebook.com/share/18WwNMMwJz/?mibextid=wwXIfr", label: "Facebook" },
-    {
-      icon: TwitterIcon,
-      href: "https://x.com/ascendoras?s=11",
-      label: "Twitter",
-    },
+    // { icon: FacebookIcon, href: "https://www.facebook.com/share/18WwNMMwJz/?mibextid=wwXIfr", label: "Facebook" },
+    // {
+    //   icon: TwitterIcon,
+    //   href: "https://x.com/ascendoras?s=11",
+    //   label: "Twitter",
+    // },
     {
       icon: InstagramIcon,
       href: "https://www.instagram.com/ascendora_talent_solutions?stkn=eTdzeTBrNWp1Y2cx&utm_source=qr",
@@ -111,6 +111,16 @@ export default function Header() {
               <Mail size={13} className="shrink-0 text-[#7fa6e3]" />
               <span className="truncate">info@ascendoratalentsolutions.co.in</span>
             </a>
+            <a
+              href="tel:+919296273325"
+              className="flex shrink-0 items-center gap-1.5 text-white/80 transition-colors hover:text-white"
+>
+              <Phone size={13} className="shrink-0 text-[#7fa6e3]" />
+              <span>+91 92962 73325</span>
+            </a>
+
+
+
           </div>
 
           <div className="flex shrink-0 items-center gap-2">

@@ -112,11 +112,11 @@ export default function Header() {
               <span className="truncate">info@ascendoratalentsolutions.co.in</span>
             </a>
             <a
-              href="tel:+919296273325"
+              href="tel:+917320962635"
               className="flex shrink-0 items-center gap-1.5 text-white/80 transition-colors hover:text-white"
 >
               <Phone size={13} className="shrink-0 text-[#7fa6e3]" />
-              <span>+91 92962 73325</span>
+              <span>+91 7320962635</span>
             </a>
 
 
